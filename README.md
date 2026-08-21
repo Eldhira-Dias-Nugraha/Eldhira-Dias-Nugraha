@@ -11,7 +11,6 @@
 - 🎓 Student Developer yang sedang belajar web development
 - 🔭 Sedang mengerjakan: portofolio & project automation
 - 🌱 Sedang belajar: Next.js & TypeScript
-- 💬 Tanya saya soal: Python, HTML/CSS, dasar-dasar web
 - ⚡ Fun fact: suka eksperimen bikin project random
 
 ---
@@ -39,8 +38,13 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Eldhira-Dias-Nugraha&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eldhira-Dias-Nugraha&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Eldhira-Dias-Nugraha&theme=github-dark" alt="Profile details" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Eldhira-Dias-Nugraha&theme=github-dark" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eldhira-Dias-Nugraha&theme=github-dark" alt="Most commit language" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Eldhira-Dias-Nugraha&theme=github-dark" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Eldhira-Dias-Nugraha&theme=github-dark" alt="Productive time" />
 </div>
 
 <div align="center">
@@ -52,7 +56,7 @@
 ## 🏆 GitHub Trophy
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Eldhira-Dias-Nugraha&theme=radical&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" />
+  <img src="https://github-trophies.devomb.com/?username=Eldhira-Dias-Nugraha&theme=radical&no-frame=true&row=1&column=7" alt="Trophies" />
 </div>
 
 ---
@@ -70,15 +74,11 @@
 ## 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Eldhira-Dias-Nugraha/Keywoard-Automation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eldhira-Dias-Nugraha&repo=Keywoard-Automation&theme=radical&hide_border=true&bg_color=0D1117" alt="Keywoard-Automation" />
-  </a>
-  <a href="https://github.com/Eldhira-Dias-Nugraha/portofolio-end">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eldhira-Dias-Nugraha&repo=portofolio-end&theme=radical&hide_border=true&bg_color=0D1117" alt="portofolio-end" />
-  </a>
-  <a href="https://github.com/Eldhira-Dias-Nugraha/vehicle-inspection-system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eldhira-Dias-Nugraha&repo=vehicle-inspection-system&theme=radical&hide_border=true&bg_color=0D1117" alt="vehicle-inspection-system" />
-  </a>
+
+[![Keywoard-Automation](https://img.shields.io/badge/Keywoard_Automation-Python_•_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Eldhira-Dias-Nugraha/Keywoard-Automation)
+[![portofolio-end](https://img.shields.io/badge/Portofolio-Next.js_•_TypeScript-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/Eldhira-Dias-Nugraha/portofolio-end)
+[![vehicle-inspection-system](https://img.shields.io/badge/Vehicle_Inspection-CSS_•_SVG_Interaktif-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://github.com/Eldhira-Dias-Nugraha/vehicle-inspection-system)
+
 </div>
 
 ---
