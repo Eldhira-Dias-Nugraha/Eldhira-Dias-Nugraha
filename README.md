@@ -4,6 +4,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=600&lines=Selamat+datang+di+GitHub+saya!;Student+Developer+%F0%9F%9A%80;Suka+ngoding+Web+%26+Automation;Terus+belajar+hal+baru+setiap+hari" alt="Typing SVG" />
 </div>
 
+<img src="assets/banner.jpg" alt="Banner" width="100%" style="border-radius: 12px;" />
+
 ---
 
 ## 🙋‍♂️ Tentang Saya
